@@ -1,0 +1,1 @@
+꼭 업대이트 봐 주세요!! [봐야할 곳](https://github.com/choeminjun/pythonwork/tree/master/theBoringStuffWithPython)
