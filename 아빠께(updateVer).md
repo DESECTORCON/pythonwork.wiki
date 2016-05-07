@@ -2,4 +2,4 @@
 (https://github.com/choeminjun/pythonwork/tree/master/theBoringStuffWithPython/chapter7/phoneAndEmail_finder.py)
 또, 제가만든 프로그램을 보려면 [봐야할 곳은 여기~!] (https://github.com/choeminjun/pythonwork/blob/master/theBoringStuffWithPython/myFunctions/functions.py)
 
-현제 chapter7을 하는중 이에용~!
+chapter7을 다 끝냈어용!~
